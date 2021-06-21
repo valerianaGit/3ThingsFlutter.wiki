@@ -11,7 +11,7 @@ Welcome to the 3ThingsFlutter wiki!
      * ground Screen 
      * calendar date
           * calendar day
-                * gratitude or fear past entries
+             * gratitude or fear past entries
 # Models
 * fear
 * gratitude

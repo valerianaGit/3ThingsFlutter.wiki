@@ -3,8 +3,9 @@ Welcome to the 3ThingsFlutter wiki!
 2. Data Persistence (SQLite)
 3. State Management (Provider -> Bloc - in the future)
 
+# Architecture 
 
-# Screens (view)
+## Screens (view)
 * HOME Screen
      * fear Screen 
      * gratitude Screen 
@@ -12,13 +13,13 @@ Welcome to the 3ThingsFlutter wiki!
      * calendar date
           * calendar day
              * gratitude or fear past entries
-# Models
+## Models
 * fear
 * gratitude
 * ground
 * calendar date
 
-# View Models
+## View Models
 * fear ViewModel
 * gratitude ViewModel
 * ground ViewModel

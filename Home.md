@@ -10,7 +10,8 @@ Welcome to the 3ThingsFlutter wiki!
      * gratitude Screen 
      * ground Screen 
      * calendar date
-          * gratitude or fear past entries
+          * calendar day
+                * gratitude or fear past entries
 # Models
 * fear
 * gratitude

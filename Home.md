@@ -24,3 +24,9 @@ Welcome to the 3ThingsFlutter wiki!
 * gratitude ViewModel
 * ground ViewModel
 * calendar date ViewModel
+
+
+# Data Persistence 
+
+
+# State Management

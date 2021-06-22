@@ -13,13 +13,13 @@ Welcome to the 3ThingsFlutter wiki!
      * calendar date
           * calendar day
              * gratitude or fear past entries
-## Models
+## Models (basic data models)
 * fear
 * gratitude
 * ground
 * calendar date
 
-## View Models
+## View Models (updates screen with formatted data from model)
 * fear ViewModel
 * gratitude ViewModel
 * ground ViewModel
@@ -27,6 +27,6 @@ Welcome to the 3ThingsFlutter wiki!
 
 
 # Data Persistence 
-
+## SQLite persistence
 
 # State Management
